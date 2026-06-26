@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1f6b46"/>
+      <stop offset="1" stop-color="#34c97a"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bff3d4"/>
+      <stop offset="1" stop-color="#5fe39a"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- trunk -->
+  <rect x="240" y="300" width="32" height="120" rx="16" fill="#173d2a"/>
+  <!-- tree canopy made of habit "cells" forming a leafy tree -->
+  <g fill="url(#leaf)">
+    <circle cx="256" cy="170" r="60"/>
+    <circle cx="186" cy="232" r="50"/>
+    <circle cx="326" cy="232" r="50"/>
+    <circle cx="220" cy="288" r="40"/>
+    <circle cx="292" cy="288" r="40"/>
+  </g>
+  <!-- streak spark -->
+  <path d="M256 96 L272 132 L256 122 L240 132 Z" fill="#fff6cc"/>
+  <!-- small heatmap dots on the trunk base ground -->
+  <g fill="#173d2a" opacity="0.55">
+    <rect x="176" y="430" width="20" height="20" rx="5"/>
+    <rect x="206" y="430" width="20" height="20" rx="5"/>
+    <rect x="236" y="430" width="20" height="20" rx="5"/>
+    <rect x="266" y="430" width="20" height="20" rx="5"/>
+    <rect x="296" y="430" width="20" height="20" rx="5"/>
+  </g>
+</svg>
